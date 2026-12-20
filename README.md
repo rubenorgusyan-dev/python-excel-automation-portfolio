@@ -1,73 +1,79 @@
-# Excel Sales Report Automation
+# Python & Excel Automation Portfolio
 
-> Portfolio demonstration. Source code and
-> Excel workbooks are not publicly included.
+**Ruben Orgusyan | Python & Excel Automation**
 
+Practical Python automation solutions for Excel
+data processing, reporting, cleaning, and validation.
 
-## Project Overview
+> Personal portfolio demonstrations. Source code
+> and Excel workbooks are not publicly included.
 
-A Python automation project designed to analyze
-Excel sales data and generate a formatted
-sales summary report.
+## Portfolio Projects
 
-## Features
+### 1. Excel Sales Report Automation
+
+A Python automation solution designed to analyze
+Excel sales data and generate a formatted sales
+summary report.
+
+#### Key Features
 
 - Automatic sales data analysis
-- Total sales calculation
-- Average sales calculation
-- Maximum and minimum sales detection
+- Total and average sales calculation
+- Maximum and minimum sales identification
 - Invalid data detection
 - Invalid cell identification
 - Formatted Excel report generation
 
-## Technologies Used
+#### Technologies Used
 
 - Python
-- OpenPyXL
+- openpyxl
 - Microsoft Excel
 
-## Project Files
+#### Sample Results
 
-- cleaned_sales.xlsx
-- excel_summary_report.py
-- sales_summary_report.xlsx
-- sales_summary_screenshot.png
+| Metric | Result |
+|---|---:|
+| Total sales | 245,000 |
+| Average sales | 49,000 |
+| Maximum sales | 80,000 |
+| Minimum sales | 35,000 |
+| Invalid entries | 3 |
+| Invalid cells | B3, B4, B9 |
 
-## How to Run
-
-Install the required library:
-
-```bash
-py -m pip install openpyxl
-```
-
-Close the Excel report before running the script.
-
-Run the script from the project folder:
-
-```bash
-py excel_summary_report.py
-```
-
-## Project Preview
+#### Project Preview
 
 ![Sales Report](sales_summary_screenshot.png)
 
-## Business Value
+#### Business Value
 
-This project helps businesses reduce manual
-reporting work, save time and identify
-invalid sales data.
+- Reduces repetitive manual reporting
+- Helps identify invalid sales data
+- Saves time on routine calculations
+- Supports more consistent business reporting
+
+---
+
+### 2. Excel Data Cleaning & Validation
+
+A Python automation solution designed to clean,
+validate, and professionally format Excel data.
+
+#### Key Features
+
+- Duplicate row removal
+- Missing value detection
+- Invalid sales identification
+- Excel formatting
+- Cleaning summary report
+
+[View Full Project](Excel_Data_Cleaning/README.md)
+
+---
 
 ## Author
 
-Ruben Orgusyan
+**Ruben Orgusyan**
 
-## Additional Portfolio Project
-
-### Excel Data Cleaning & Validation
-
-Python automation for cleaning, validating,
-and formatting Excel data.
-
-[View Full Project](Excel_Data_Cleaning/README.md)
+Python & Excel Automation
