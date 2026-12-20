@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/README.md
+!/sales_summary_screenshot.png
+
+!/Excel_Data_Cleaning/
+/Excel_Data_Cleaning/*
+!/Excel_Data_Cleaning/README.md
+!/Excel_Data_Cleaning/data_cleaning_before.png
+!/Excel_Data_Cleaning/data_cleaning_after.png
+!/Excel_Data_Cleaning/data_cleaning_summary.png
