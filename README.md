@@ -71,7 +71,28 @@ validate, and professionally format Excel data.
 [View Full Project](Excel_Data_Cleaning/README.md)
 
 ---
+ ### 3. Python Automatic File Organizer
 
+A Python automation solution for organizing vehicle files by make and model, reducing manual work and verifying file integrity.
+
+#### Key Features
+
+- Automated file classification
+- Brand name normalization
+- Original file and filename preservation
+- Existing file overwrite prevention
+- File content verification
+- Automated Excel reporting
+
+#### Test Results
+
+- 8 of 8 sample files successfully verified
+- 0 unverified files
+- 0 extra files
+
+[View Full Project](Python_File_Organizer/README.md)
+
+---
 ## Author
 
 **Ruben Orgusyan**
